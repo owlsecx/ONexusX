@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=ONexusX
+GenericName=Nexus Repository Config Auditor
+Comment=Offline Sonatype Nexus config auditor — nexus.properties, Jetty TLS, realms/anonymous, LDAP/SAML/Crowd, repos/blobstores, nginx; CWE + ATT&CK, SARIF
+Exec=x-terminal-emulator -e bash -c "ONexusX; echo; read -n1 -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=Security;System;
+Keywords=ONexusX;owlsec;nexus;sonatype;repository;jetty;audit;sarif;
+StartupNotify=true

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "onexusx"
+version = "1.0"
+description = "Sonatype Nexus Repository Manager Configuration Auditor — offline, read-only audit of nexus.properties, Jetty TLS, realms & anonymous access, LDAP/SAML/Crowd, repository & blobstore exports, data-dir permissions and nginx reverse proxy, scored A+…F with CWE + MITRE ATT&CK and TXT/MD/JSON/CSV/SARIF export"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0" }
+authors = [{ name = "khaled.s.haddad" }]
+keywords = ["nexus", "sonatype", "repository", "jetty", "audit", "security", "sarif", "owlsec"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: System Administrators",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: System :: Systems Administration",
+]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+ONexusX = "onexusx.entry_point:main"
+
+[tool.setuptools]
+packages = ["onexusx"]
