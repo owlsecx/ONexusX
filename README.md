@@ -19,9 +19,7 @@ nexus.properties · Jetty TLS · realms · LDAP/SAML/Crowd · repositories · bl
 
 ---
 
-> ⚠️ **AUTHORISED USE ONLY.** Offline by design — ONexusX only reads files, never
-> modifies them and makes no network connections. Audit only systems you own or
-> are authorised to assess.
+> ⚠️ **AUTHORISED USE ONLY** — Offline by design — ONexusX only reads files, never modifies them and makes no network connections. Audit only systems you own or are authorised to assess. Unauthorised use is illegal.
 
 ## 📌 Overview
 
@@ -61,6 +59,12 @@ every one of those files and produces CI-friendly SARIF with real ATT&CK context
 - **CWE + MITRE ATT&CK** on every rule; **A+…F** scoring and grading
 - Offline `--root` discovery; export **TXT / MD / JSON / CSV / SARIF**; `--fail-on`
 - `--demo` self-test; interactive menu TUI and a non-interactive CLI
+
+## ⚙️ Requirements
+
+- **Linux**
+- Prebuilt binary: nothing else needed
+- From source: Python 3.8+, standard library only
 
 ## 📥 Install
 
